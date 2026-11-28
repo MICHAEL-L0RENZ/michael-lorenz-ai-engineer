@@ -118,6 +118,9 @@ I'm especially passionate about developing **AI-powered frameworks** that integr
 * **GitHub:** [10.5281/zenodo.15766749](https://github.com/MICHAEL-L0RENZ/michael-lorenz-ai-engineer/tree/v1.1.1)
 *   * **Software Heritage:** [Archived Source](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/MICHAEL-L0RENZ/michael-lorenz-ai-engineer)
 
+* **The Digital Identity Corpus: A Framework for Strategic AI Engineering & Immutable Infrastructure**
+    * **European Commission / European Open Science Cloud (EOSC) - EU Node:** [/software/50%7Cdoi_dedup___::05dd23ddf58bbd2c17bf5a64ea74a2d5](https://open-science-cloud.ec.europa.eu/resources/software/50%7Cdoi_dedup___::05dd23ddf58bbd2c17bf5a64ea74a2d5)
+
 * **HuggingFace Dataset on AI Engineering**
     * **Zenodo Record:** [records/15727261](https://zenodo.org/records/15727261)
 
