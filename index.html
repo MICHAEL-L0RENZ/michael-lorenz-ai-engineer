@@ -20,6 +20,86 @@
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
+  <style>
+    .credential-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-top: 0.65rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 0, 0, 0.12);
+      background: #f7f9fc;
+      color: inherit;
+      font-size: 0.875rem;
+      text-decoration: none;
+    }
+    .credential-pill:hover {
+      border-color: rgba(0, 0, 0, 0.25);
+    }
+    .credential-card {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1.5rem;
+      align-items: center;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 1.25rem 1.5rem;
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+      background: #ffffff;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+      font-family: inherit;
+    }
+    .credential-embed-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-width: 156px;
+    }
+    .credential-embed-wrap iframe,
+    .credential-embed-wrap a {
+      font-family: inherit !important;
+    }
+    .credential-meta h4 {
+      margin: 0 0 0.35rem 0;
+      font-size: 1.05rem;
+    }
+    .credential-meta p {
+      margin: 0 0 0.75rem 0;
+      color: #555;
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+    .credential-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.85rem;
+    }
+    .credential-tags span {
+      font-size: 0.78rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      background: #f1f4f8;
+      color: #333;
+    }
+    .credential-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    @media (max-width: 640px) {
+      .credential-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .credential-tags {
+        justify-content: center;
+      }
+    }
+  </style>
+
   <script type="application/ld+json">
   [
     {
@@ -123,7 +203,7 @@
           "credentialCategory": "Certificate",
           "identifier": "e920a8cb-3569-4b87-8216-260b43ddd062",
           "dateCreated": "2026-12-16",
-          "url": "https://www.credly.com/earner/earned/badge/e920a8cb-3569-4b87-8216-260b43ddd062",
+          "url": "https://www.credly.com/badges/e920a8cb-3569-4b87-8216-260b43ddd062/public_url",
           "recognizedBy": {
             "@type": "Organization",
             "name": "Google Cloud",
@@ -322,8 +402,8 @@
         "https://www.youtube.com/@ML_and_AI",
         "https://music.youtube.com/channel/UCDH_sT0R0EF0MimdmIw0CJw",
         "https://www.youtube.com/@BT_BatteryTechnology",
-        "https://music.amazon.com/podcasts/258dd4a9-b27b-42e9-976c-fb9395b5a507/michael-lorenz-m-sc-energy-podcast",
-        "https://music.amazon.com/podcasts/7988f1e5-35f2-49b6-81a0-714e9c3dd6c0/michael-lorenz-%E2%80%93-strategic-ai-digital-twins-and-future-tech",
+        "https://music.amazon.de/podcasts/258dd4a9-b27b-42e9-976c-fb9395b5a507/michael-lorenz-m-sc-energy-podcast",
+        "https://music.amazon.de/podcasts/7988f1e5-35f2-49b6-81a0-714e9c3dd6c0/michael-lorenz-%E2%80%93-strategic-ai-digital-twins-and-future-tech",
         "https://www.amazon.de/Michael-Lorenz-Environment-Technology-Podcast/dp/B0F6KCW1JG",
         "https://www.amazon.de/Welcome-Michael-Lorenz-Strategy-Technologies/dp/B0F6KJ9KMN",
         "https://www.audible.de/podcast/Michael-Lorenz-MSc-Energy-Environment-Technology-KIT-Podcast/B0F6K9SVKX",
@@ -564,6 +644,9 @@
     <h1>Michael Lorenz, Dipl.-Ing. (KIT)</h1>
     <h2>AI Engineer, Digital Strategist & Cognitive Technologist</h2>
     <p class="location"><i class="fa-solid fa-location-dot"></i> Karlsruhe, Germany</p>
+    <a href="#credentials" class="credential-pill">
+      <i class="fa-solid fa-certificate"></i> Google Cloud Computing Foundations Certificate
+    </a>
   </header>
 
   <main class="profile-main">
@@ -572,7 +655,7 @@
       <h3>About Me</h3>
       <p>
         As a <a href="https://www.crunchbase.com/person/michael-lorenz-6fb0" target="_blank"><strong>Crunchbase Global Top 125 Strategic AI Engineer (01/2026)</strong></a> and Cognitive Technologist based in Karlsruhe, Germany,
-        Michael Lorenz holds a Master's (M.Sc.) equivalent degree in Engineering (Dipl.-Ing.) specializing in Energy & Environment Technology from the Karlsruhe Institute of Technology (KIT). He specializes in leveraging AI for complex system challenges. His focus areas include AI-powered Digital Twins, advanced Battery Analytics, scalable Cloud Infrastructure design, and the analysis of Cognitive Systems. He is passionate about driving sustainable system innovation through data-driven insights and strategic technological application, combining analytical rigor with creative, multiperspective problem-solving.
+        Michael Lorenz holds a Master's (M.Sc.) equivalent degree in Engineering (Dipl.-Ing.) specializing in Energy & Environment Technology from the Karlsruhe Institute of Technology (KIT) and is a holder of the <a href="https://www.credly.com/badges/e920a8cb-3569-4b87-8216-260b43ddd062/public_url" target="_blank" rel="noopener noreferrer"><strong>Google Cloud Computing Foundations Certificate</strong></a>. He specializes in leveraging AI for complex system challenges. His focus areas include AI-powered Digital Twins, advanced Battery Analytics, scalable Cloud Infrastructure design, and the analysis of Cognitive Systems. He is passionate about driving sustainable system innovation through data-driven insights and strategic technological application, combining analytical rigor with creative, multiperspective problem-solving.
       </p>
       <p>
         A graduate of the Karlsruhe Institute of Technology (KIT), he engages critically with technological trends and their societal implications. His goal is to develop and apply technology in a way that is not only efficient but also responsible and human-centered.
@@ -582,8 +665,25 @@
 
     <section id="credentials" class="credentials-section">
       <h3>Verified Credentials</h3>
-      <div class="badge-grid" style="display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap;">
-        <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="e920a8cb-3569-4b87-8216-260b43ddd062" data-share-badge-host="https://www.credly.com"></div>
+      <div class="credential-card">
+        <div class="credential-embed-wrap">
+          <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="e920a8cb-3569-4b87-8216-260b43ddd062" data-share-badge-host="https://www.credly.com"></div>
+        </div>
+        <div class="credential-meta">
+          <h4>Google Cloud Computing Foundations Certificate</h4>
+          <p>Issued by Google Cloud on December 16, 2026 (no expiration). Covers foundational cloud architecture, data processing, and security on Google Cloud.</p>
+          <div class="credential-tags">
+            <span>BigQuery</span>
+            <span>Cloud Infrastructure</span>
+            <span>IAM</span>
+            <span>Network Security</span>
+            <span>Compute Engine</span>
+            <span>Data &amp; ML</span>
+          </div>
+          <a href="https://www.credly.com/badges/e920a8cb-3569-4b87-8216-260b43ddd062/public_url" target="_blank" rel="noopener noreferrer" class="credential-link">
+            Verify on Credly <i class="fas fa-external-link-alt" style="margin-left: 4px;"></i>
+          </a>
+        </div>
       </div>
     </section>
 
