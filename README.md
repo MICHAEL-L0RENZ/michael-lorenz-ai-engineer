@@ -1,7 +1,7 @@
-# Michael Lorenz, M.Sc. Energy & Environment Technology (KIT) - AI Engineer, Cognitive Technologist & Strategic Innovator
+# Michael Lorenz, Dipl.-Ing. (KIT) - AI Engineer, Cognitive Technologist & Strategic Innovator
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/MICHAEL-L0RENZ/michael-lorenz-ai-engineer/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/MICHAEL-L0RENZ/michael-lorenz-ai-engineer)
 
-Welcome to the official GitHub profile of **Michael Lorenz**, M.Sc. Energy & Environment Technology (KIT), an engineer and technologist with a strong focus on artificial intelligence, battery technology, digital twin infrastructure, and cognitive system design.
+Welcome to the official GitHub profile of **Michael Lorenz**, Dipl.-Ing. (KIT), an engineer and technologist with a strong focus on artificial intelligence, battery technology, digital twin infrastructure, and cognitive system design.
 
 Driven by curiosity, sustainability, and the pursuit of long-term value, I build bridges between **engineering, AI innovation**, and **strategic systems thinking**. My work combines cloud-native technologies, intelligent infrastructures, and data-centric engineering methods with a deep interest in **human-AI collaboration**, **open science**, and **future-proof design principles**.
 
@@ -148,7 +148,7 @@ I'm especially passionate about developing **AI-powered frameworks** that integr
   https://chatgpt.com/g/g-6756044be0c481919498df3cbee65aa1-digital-leadership-transformation-ai-coach
 - **Digital AI Learning Journey Coach** - Personalized AI Learning Paths  
   https://chatgpt.com/g/g-675b77c12aec819182ebc9ec62428a34-digital-ai-learning-journey-coach-v1-0
-- **Michael Lorenz, M.Sc. Energy & Environment (KIT)** - Personalized AI-Self  
+- **Michael Lorenz, Dipl.-Ing. (KIT)** - Personalized AI-Self  
   https://chatgpt.com/g/g-681f75b42a988191b3de50602d3a35e0-michael-lorenz-m-sc-energy-environment-kit  
 - **Claude-based Leadership Assessment** - AI-assisted Self-Evaluation  
   https://claude.site/artifacts/f5b4d943-399b-4eb8-8f7d-49a128a53b37
@@ -189,13 +189,13 @@ I'm especially passionate about developing **AI-powered frameworks** that integr
 
 - **Spotify Podcast Creator** - Michael Lorenz AI & Strategy  
   https://creators.spotify.com/pod/show/michaellorenz/
-- **Spotify Podcast (Substack Feed)** - Michael Lorenz, M.Sc. Energy & Environment Technology (KIT)  Podcast
+- **Spotify Podcast (Substack Feed)** - Michael Lorenz, Dipl.-Ing. (KIT) Podcast
   https://open.spotify.com/show/6cLgxVrLctWP9GlQabfkel
 - **Spotify Podcast** - Welcome to Michael Lorenz – The Podcast on AI, Digital Strategy and Future Technologies! Podcast
   https://open.spotify.com/show/3HfSiy4rE680CiC5rXug2F
 - **Spotify Podcast RSS Feed** - Welcome to Michael Lorenz – The Podcast on AI, Digital Strategy and Future Technologies!
   https://anchor.fm/s/10295b2f0/podcast/rss
-- **Substack Podcast RSS Feed** - Michael Lorenz M.Sc. Energy  
+- **Substack Podcast RSS Feed** - Michael Lorenz, Dipl.-Ing. (KIT)  
   https://api.substack.com/feed/podcast/4336081.rss
 - **YouTube** - ML & AI  
   https://www.youtube.com/@ML_and_AI
@@ -211,7 +211,7 @@ I'm especially passionate about developing **AI-powered frameworks** that integr
   https://www.amazon.de/Michael-Lorenz-Environment-Technology-Podcast/dp/B0F6KCW1JG
 - **Amazon Music Profile** - Creator Page  
   https://music.amazon.de/profiles/@michael-lorenz
-- **Apple Podcast (Substack RSS)** - Michael-Lorenz M.Sc. Energy Podcast  
+- **Apple Podcast (Substack RSS)** - Michael-Lorenz Dipl.-Ing. (KIT) Podcast  
   https://podcasts.apple.com/us/podcast/michael-lorenz-m-sc-energy-podcast/id1812199274
 - **SoundCloud** - AI & Tech Audio Clips  
   https://soundcloud.com/michael-lorenz-ai/
