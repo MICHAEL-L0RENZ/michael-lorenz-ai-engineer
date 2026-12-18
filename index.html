@@ -23,10 +23,10 @@
   <style>
     .credential-card {
       display: grid;
-      grid-template-columns: auto 1fr;
+      grid-template-columns: minmax(180px, 210px) 1fr;
       gap: 1.5rem;
       align-items: center;
-      max-width: 720px;
+      max-width: 780px;
       margin: 0 auto;
       padding: 1.25rem 1.5rem;
       border: 1px solid rgba(0, 0, 0, 0.1);
@@ -37,19 +37,33 @@
     }
     .credential-embed-wrap {
       display: flex;
+      flex-direction: column;
       justify-content: center;
       align-items: center;
-      min-width: 156px;
+      min-width: 180px;
+      overflow: visible;
+    }
+    .credential-embed-wrap iframe {
+      max-width: none;
+    }
+    .credential-title-two-line {
+      margin-top: 0.45rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      line-height: 1.3;
+      text-align: center;
+      color: #222;
+      max-width: 190px;
     }
     .credential-meta h4 {
       margin: 0 0 0.35rem 0;
-      font-size: 1.05rem;
+      font-size: 1.08rem;
     }
     .credential-meta p {
       margin: 0 0 0.75rem 0;
       color: #555;
       font-size: 0.92rem;
-      line-height: 1.5;
+      line-height: 1.55;
     }
     .credential-tags {
       display: flex;
@@ -297,7 +311,8 @@
         "Responsible AI", "Verantwortungsvolle KI (Responsible AI)", "DevOps", "Site Reliability Engineering (SRE)",
         "BigQuery", "Cloud Infrastructure", "Cloud Storage", "Compute Engine",
         "Identity And Access Management (IAM)", "Network Security", "APIs", "AppDev",
-        "Cloud Foundations", "Cloud Functions", "Data & ML", "DataProc"
+        "Cloud Foundations", "Cloud Functions", "Data & ML", "DataProc",
+        "Cloud Run", "Cloud Networking", "Serverless Architectures"
       ],
       "sameAs": [
         "https://www.crunchbase.com/person/michael-lorenz-6fb0",
@@ -383,7 +398,7 @@
         "https://music.youtube.com/channel/UCDH_sT0R0EF0MimdmIw0CJw",
         "https://www.youtube.com/@BT_BatteryTechnology",
         "https://music.amazon.de/podcasts/258dd4a9-b27b-42e9-976c-fb9395b5a507/michael-lorenz-m-sc-energy-podcast",
-        "https://music.amazon.de/podcasts/7988f1e5-35f2-49b6-81a0-714e9c3dd6c0/michael-lorenz-%E2%80%93-strategic-ai-digital-twins-and-future-tech",
+        "https://music.amazon.de/podcasts/7988f1e5-35f2-49b6-81a0-714e9c3dd6c0/welcome-to-michael-lorenz-%E2%80%93-the-podcast-on-ai-digital-strategy-and-future-technologies",
         "https://www.amazon.de/Michael-Lorenz-Environment-Technology-Podcast/dp/B0F6KCW1JG",
         "https://www.amazon.de/Welcome-Michael-Lorenz-Strategy-Technologies/dp/B0F6KJ9KMN",
         "https://www.audible.de/podcast/Michael-Lorenz-MSc-Energy-Environment-Technology-KIT-Podcast/B0F6K9SVKX",
@@ -645,16 +660,20 @@
       <div class="credential-card">
         <div class="credential-embed-wrap">
           <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="e920a8cb-3569-4b87-8216-260b43ddd062" data-share-badge-host="https://www.credly.com"></div>
+          <div class="credential-title-two-line">Google Cloud Computing<br>Foundations Certificate</div>
         </div>
         <div class="credential-meta">
           <h4>Google Cloud Computing Foundations Certificate</h4>
-          <p>Issued by Google Cloud on December 16, 2026 (no expiration). Covers foundational cloud architecture, data processing, and security on Google Cloud.</p>
+          <p>Issued by Google Cloud on December 16, 2026 (no expiration). Covers foundational Google Cloud architecture, IAM and VPC network security, serverless APIs, distributed data pipelines (BigQuery, Dataproc, Cloud Storage), and cloud-native readiness for AI and ML workloads.</p>
           <div class="credential-tags">
             <span>BigQuery</span>
-            <span>Cloud Infrastructure</span>
+            <span>Dataproc</span>
+            <span>Cloud Storage</span>
+            <span>Compute Engine</span>
+            <span>Cloud Functions</span>
             <span>IAM</span>
             <span>Network Security</span>
-            <span>Compute Engine</span>
+            <span>APIs &amp; AppDev</span>
             <span>Data &amp; ML</span>
           </div>
           <a href="https://www.credly.com/badges/e920a8cb-3569-4b87-8216-260b43ddd062/public_url" target="_blank" rel="noopener noreferrer" class="credential-link">
